@@ -1,3 +1,5 @@
+---
+---
 <!DOCTYPE html><html lang="zh-Hant"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -255,6 +257,22 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </article>
 
       </section>
+<section class="mt-gutter-xl">
+  <h2 class="font-headline text-headline-lg">Blog</h2>
+  {% if site.posts.size > 0 %}
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md mt-gutter-md">
+    {% for post in site.posts %}
+    <a href="{{ post.url }}" class="block rounded-xl border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg hover:shadow-md transition-shadow">
+      <span class="font-label text-label-sm opacity-70">{{ post.date | date: "%Y-%m-%d" }}</span>
+      <h3 class="font-title text-title-lg mt-gutter-xs">{{ post.title }}</h3>
+      <p class="font-body text-body-md opacity-80 mt-gutter-xs">{{ post.excerpt | strip_html | truncate: 80 }}</p>
+    </a>
+    {% endfor %}
+  </div>
+  {% else %}
+  <p class="font-body text-body-md opacity-70 mt-gutter-sm">還沒有文章。</p>
+  {% endif %}
+</section>
     </main>
 
     <!-- Footer -->
