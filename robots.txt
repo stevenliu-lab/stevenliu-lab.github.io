@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://zelythur.me/sitemap.xml
+Sitemap: https://www.zelythur.me/sitemap.xml
