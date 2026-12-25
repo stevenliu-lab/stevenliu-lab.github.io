@@ -197,13 +197,127 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
-        {% for post in site.posts %}
-        <a href="{{ post.url }}" class="bg-surface border border-outline-variant rounded-xl p-gutter-lg shadow-sm hover:border-primary hover:shadow-md transition-colors flex flex-col gap-gutter-sm">
-          <time class="font-label text-label-sm text-on-surface-variant">{{ post.date | date: "%Y-%m-%d" }}</time>
-          <h3 class="font-title text-title-lg text-primary">{{ post.title }}</h3>
-          <p class="font-body text-body-md text-on-surface-variant">{{ post.excerpt | strip_html | truncate: 80 }}</p>
-        </a>
-        {% endfor %}
+
+        <!-- Product 1: yt-dlp-space -->
+        <article data-component-id="card-product-blue" data-component-type="card" data-component-variant="pastel" class="bg-pastel-blue rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-lg h-full">
+          <div class="flex flex-col gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-headline text-headline-md text-on-pastel-blue break-words" data-design-text-token="headline-md">
+                yt-dlp-space
+              </h3>
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface text-primary shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">download</span>
+              </span>
+            </header>
+            <p class="font-body text-body-md text-on-pastel-blue text-pretty" data-design-text-token="body-md">
+              貼上連結，輕鬆下載線上影片與音訊。
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <a href="https://github.com/stevenliu-lab/yt-dlp-space" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-lg hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change whitespace-nowrap shrink-0">
+                <span data-design-text-token="label-lg">開啟專案</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+              <button type="button" data-copy-prompt="請幫我把 https://github.com/stevenliu-lab/yt-dlp-space 掛載成一個 fullstack 空間。repo 裡 muse-space/ 是已實測的 Muse 空間版原始碼，請照它原樣建立空間、不要自己重寫邏輯，只需把 yt-dlp、ffmpeg、node 的工具路徑改成你環境裡實際的位置，並確認環境裡有安裝 yt-dlp、ffmpeg 和 node（缺的自動安裝）。重要：下載必須用背景任務加前端輪詢進度，建立任務要立刻回傳 jobId，不要在單次請求裡同步等下載跑完，空間單次請求有 30 秒上限，同步等會被砍掉報錯或卡在建立任務。" class="copy-prompt-btn inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-lg hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change whitespace-nowrap shrink-0">
+                <span data-design-text-token="label-lg">複製提示詞</span>
+              </button>
+            </div>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              複製這段貼給你的 Muse，它會幫你裝好
+            </p>
+          </div>
+        </article>
+
+        <!-- Product 2: ffmpeg-space -->
+        <article data-component-id="card-product-mint" data-component-type="card" data-component-variant="pastel" class="bg-pastel-mint rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-lg h-full">
+          <div class="flex flex-col gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-headline text-headline-md text-on-pastel-mint break-words" data-design-text-token="headline-md">
+                ffmpeg-space
+              </h3>
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface text-on-pastel-mint shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">tune</span>
+              </span>
+            </header>
+            <p class="font-body text-body-md text-on-pastel-mint text-pretty" data-design-text-token="body-md">
+              上傳影音檔案，轉換格式與畫質。
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <a href="https://github.com/stevenliu-lab/ffmpeg-space" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-lg hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change whitespace-nowrap shrink-0">
+                <span data-design-text-token="label-lg">開啟專案</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+              <button type="button" data-copy-prompt="請幫我把 https://github.com/stevenliu-lab/ffmpeg-space 掛載成一個 fullstack 空間。repo 裡 muse-space/ 是已實測的 Muse 空間版原始碼，請照它原樣建立空間、不要自己重寫邏輯，只需把 ffmpeg 的工具路徑改成你環境裡實際的位置，並確認環境裡有安裝 ffmpeg（缺的自動安裝）。重要：轉檔必須用背景任務加前端輪詢進度，建立任務要立刻回傳 jobId，不要在單次請求裡同步等轉檔跑完，空間單次請求有 30 秒上限，同步等會被砍掉報錯或卡在建立任務。" class="copy-prompt-btn inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-lg hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change whitespace-nowrap shrink-0">
+                <span data-design-text-token="label-lg">複製提示詞</span>
+              </button>
+            </div>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              複製這段貼給你的 Muse，它會幫你裝好
+            </p>
+          </div>
+        </article>
+
+        <!-- Product 3: pdf-space -->
+        <article data-component-id="card-product-lavender" data-component-type="card" data-component-variant="pastel" class="bg-pastel-lavender rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-lg h-full">
+          <div class="flex flex-col gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-headline text-headline-md text-on-pastel-lavender break-words" data-design-text-token="headline-md">
+                pdf-space
+              </h3>
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface text-on-pastel-lavender shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">description</span>
+              </span>
+            </header>
+            <p class="font-body text-body-md text-on-pastel-lavender text-pretty" data-design-text-token="body-md">
+              PDF 萬用工具箱：合併、分割、整理文件。
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <a href="https://github.com/stevenliu-lab/pdf-space" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-lg hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change whitespace-nowrap shrink-0">
+                <span data-design-text-token="label-lg">開啟專案</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+              <button type="button" data-copy-prompt="請幫我把 https://github.com/stevenliu-lab/pdf-space 掛載成一個 fullstack 空間。repo 裡 muse-space/ 是已實測的 Muse 空間版原始碼，請照它原樣建立空間、不要自己重寫邏輯，只需把工具路徑改成你環境裡實際的位置，並確認環境裡有安裝 libreoffice 與 fonts-noto-cjk 中文字型（缺的自動安裝）。重要：處理必須用背景任務加前端輪詢進度，建立任務要立刻回傳 jobId，不要在單次請求裡同步等處理跑完，空間單次請求有 30 秒上限，同步等會被砍掉報錯或卡在建立任務。" class="copy-prompt-btn inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-lg hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change whitespace-nowrap shrink-0">
+                <span data-design-text-token="label-lg">複製提示詞</span>
+              </button>
+            </div>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              複製這段貼給你的 Muse，它會幫你裝好
+            </p>
+          </div>
+        </article>
+
+        <!-- Product 4: CTF Course -->
+        <article data-component-id="card-product-peach" data-component-type="card" data-component-variant="pastel" class="bg-pastel-peach rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-lg h-full">
+          <div class="flex flex-col gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-headline text-headline-md text-on-pastel-peach break-words" data-design-text-token="headline-md">
+                CTF Course
+              </h3>
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface text-on-pastel-peach shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shield</span>
+              </span>
+            </header>
+            <p class="font-body text-body-md text-on-pastel-peach text-pretty" data-design-text-token="body-md">
+              從網路基礎到逆向工程的免費自學課程，文字講義配實戰挑戰。
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <a href="../home/Home.html" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-lg hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change whitespace-nowrap shrink-0">
+              <span data-design-text-token="label-lg">開始學習</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+            </a>
+          </div>
+        </article>
+
       </div>
     </section>
 
@@ -217,27 +331,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
-        <a href="#blog-meta-muse" data-component-id="card-blog-post" data-component-type="card" data-component-variant="interactive" class="bg-surface border border-outline-variant rounded-xl p-gutter-lg shadow-sm hover:border-primary hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change flex flex-col justify-between gap-gutter-md">
-          <div class="flex flex-col gap-gutter-sm">
-            <header class="flex items-center justify-between gap-gutter-sm">
-              <div class="flex items-center gap-gutter-sm">
-                <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-pastel-lavender text-on-pastel-lavender shrink-0">
-                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">article</span>
-                </span>
-                <time datetime="2026-12-25" class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">
-                  2026-12-25
-                </time>
-              </div>
-              <span class="material-symbols-outlined text-outline" aria-hidden="true">arrow_forward</span>
-            </header>
-            <h3 class="font-title text-title-lg text-primary text-balance break-words" data-design-text-token="title-lg">
-              Meta Muse 登台：資安爭議這麼多，我為什麼還是給它好評？
-            </h3>
-            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
-              最近 Meta 的個人 AI 代理「Muse」在台灣上線，社群上一片兩極評價：有人玩得很開心，也有人一綁帳號就喊被盜。作為這個站的第一篇文章，我想整理一下…
-            </p>
-          </div>
+        {% for post in site.posts %}
+        <a href="{{ post.url }}" class="bg-surface border border-outline-variant rounded-xl p-gutter-lg shadow-sm hover:border-primary hover:shadow-md transition-colors flex flex-col gap-gutter-sm">
+          <time class="font-label text-label-sm text-on-surface-variant">{{ post.date | date: "%Y-%m-%d" }}</time>
+          <h3 class="font-title text-title-lg text-primary">{{ post.title }}</h3>
+          <p class="font-body text-body-md text-on-surface-variant">{{ post.excerpt | strip_html | truncate: 80 }}</p>
         </a>
+        {% endfor %}
       </div>
     </section>
 
