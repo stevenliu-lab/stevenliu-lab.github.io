@@ -128,10 +128,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </a>
 
       <nav aria-label="主要導覽" class="flex flex-wrap items-center gap-gutter-sm">
-        <a href="#products" class="inline-flex items-center min-h-[44px] px-gutter-sm rounded-full font-label text-label-lg text-primary bg-pastel-blue transition-colors duration-state-change">
+        <a id="nav-products" href="#products" class="inline-flex items-center min-h-[44px] px-gutter-sm rounded-full font-label text-label-lg text-primary bg-pastel-blue transition-colors duration-state-change">
           <span data-design-text-token="label-lg">Products</span>
         </a>
-        <a href="#blog" class="inline-flex items-center min-h-[44px] px-gutter-sm rounded-full font-label text-label-lg text-on-surface-variant hover:text-primary hover:bg-pastel-blue transition-colors duration-state-change">
+        <a id="nav-blogs" href="#blog" class="inline-flex items-center min-h-[44px] px-gutter-sm rounded-full font-label text-label-lg text-on-surface-variant hover:text-primary hover:bg-pastel-blue transition-colors duration-state-change">
           <span data-design-text-token="label-lg">Blogs</span>
         </a>
         <a href="https://github.com/stevenliu-lab" target="_blank" rel="noopener noreferrer" data-component-id="button-github" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-lg hover:bg-pastel-blue hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change whitespace-nowrap shrink-0">
@@ -356,7 +356,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <a href="#blog" class="inline-flex items-center min-h-[44px] px-gutter-xs font-label text-label-sm text-on-surface-variant hover:text-primary underline underline-offset-4">
           <span data-design-text-token="label-sm">Blogs</span>
         </a>
-        <a href="#privacy" class="inline-flex items-center min-h-[44px] px-gutter-xs font-label text-label-sm text-on-surface-variant hover:text-primary underline underline-offset-4">
+        <a href="privacy.html" class="inline-flex items-center min-h-[44px] px-gutter-xs font-label text-label-sm text-on-surface-variant hover:text-primary underline underline-offset-4">
           <span data-design-text-token="label-sm">隱私權政策</span>
         </a>
       </nav>
@@ -394,4 +394,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </script>
 
 
+<script>
+(function(){var P=document.getElementById('nav-products'),B=document.getElementById('nav-blogs');
+function set(blog){[P,B].forEach(function(a){a.classList.remove('text-primary','bg-pastel-blue');a.classList.add('text-on-surface-variant');});
+var a=blog?B:P;a.classList.add('text-primary','bg-pastel-blue');a.classList.remove('text-on-surface-variant');}
+P.addEventListener('click',function(){set(false)});B.addEventListener('click',function(){set(true)});
+var obs=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)set(e.target.id==='blog');});},{rootMargin:'-40% 0px -55% 0px'});
+['products','blog'].forEach(function(id){var el=document.getElementById(id);if(el)obs.observe(el);});})();
+</script>
 </body></html>
