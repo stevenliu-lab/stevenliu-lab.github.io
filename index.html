@@ -235,14 +235,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="flex flex-col gap-gutter-sm">
             <header class="flex items-center justify-between gap-gutter-sm">
               <h3 class="font-headline text-headline-md text-on-pastel-mint break-words" data-design-text-token="headline-md">
-                ffmpeg-space
+                媒體轉碼器
               </h3>
               <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface text-on-pastel-mint shrink-0">
                 <span class="material-symbols-outlined text-title-lg" aria-hidden="true">tune</span>
               </span>
             </header>
             <p class="font-body text-body-md text-on-pastel-mint text-pretty" data-design-text-token="body-md">
-              上傳影音檔案，轉換格式與畫質。
+              上傳影音或圖片，轉換格式與畫質；圖片支援 PNG/JPG/WebP/BMP/TIFF/AVIF 互轉，可自訂像素寬高。
             </p>
           </div>
 
@@ -252,7 +252,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <span data-design-text-token="label-lg">開啟專案</span>
                 <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
               </a>
-              <button type="button" data-copy-prompt="請幫我把 https://github.com/zelythur-lab/ffmpeg-space 掛載成一個 fullstack 空間。repo 裡 muse-space/ 是已實測的 Muse 空間版原始碼，請照它原樣建立空間、不要自己重寫邏輯，只需把 ffmpeg 的工具路徑改成你環境裡實際的位置，並確認環境裡有安裝 ffmpeg（缺的自動安裝）。重要：轉檔必須用背景任務加前端輪詢進度，建立任務要立刻回傳 jobId，不要在單次請求裡同步等轉檔跑完，空間單次請求有 30 秒上限，同步等會被砍掉報錯或卡在建立任務。" class="copy-prompt-btn inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-lg hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change whitespace-nowrap shrink-0">
+              <button type="button" data-copy-prompt="請幫我把 https://github.com/zelythur-lab/ffmpeg-space 掛載成一個 fullstack 空間。repo 裡 muse-space/ 是已實測的 Muse 空間版原始碼，請照它原樣建立空間、不要自己重寫邏輯，只需把 ffmpeg 的工具路徑改成你環境裡實際的位置，並確認環境裡有安裝 ffmpeg（缺的自動安裝）。功能含圖片轉換（PNG/JPG/WebP/BMP/TIFF/AVIF 互轉、影片取第一幀）與自訂像素寬高。重要：轉檔必須用背景任務加前端輪詢進度，建立任務要立刻回傳 jobId，不要在單次請求裡同步等轉檔跑完，空間單次請求有 30 秒上限，同步等會被砍掉報錯或卡在建立任務。" class="copy-prompt-btn inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-lg hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change whitespace-nowrap shrink-0">
                 <span data-design-text-token="label-lg">複製提示詞</span>
               </button>
             </div>
