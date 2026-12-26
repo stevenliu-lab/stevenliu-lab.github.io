@@ -3,7 +3,7 @@
 <!DOCTYPE html><html lang="zh-Hant"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>stevenliu-lab — 開源媒體工具與自學資安課程</title>
+  <title>zelythur-lab — 開源媒體工具與自學資安課程</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
 globalThis.tailwind = globalThis.tailwind || {};
@@ -124,7 +124,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-pastel-blue text-primary shrink-0">
           <span class="material-symbols-outlined text-title-lg" aria-hidden="true">terminal</span>
         </span>
-        <span class="font-title text-title-md tracking-tight" data-design-text-token="title-md">stevenliu-lab</span>
+        <span class="font-title text-title-md tracking-tight" data-design-text-token="title-md">zelythur-lab</span>
       </a>
 
       <nav aria-label="主要導覽" class="flex flex-wrap items-center gap-gutter-sm">
@@ -134,7 +134,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <a id="nav-blogs" href="#blog" class="inline-flex items-center min-h-[44px] px-gutter-sm rounded-full font-label text-label-lg text-on-surface-variant hover:text-primary hover:bg-pastel-blue transition-colors duration-state-change">
           <span data-design-text-token="label-lg">Blogs</span>
         </a>
-        <a href="https://github.com/stevenliu-lab" target="_blank" rel="noopener noreferrer" data-component-id="button-github" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-lg hover:bg-pastel-blue hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change whitespace-nowrap shrink-0">
+        <a href="https://github.com/zelythur-lab" target="_blank" rel="noopener noreferrer" data-component-id="button-github" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-lg hover:bg-pastel-blue hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change whitespace-nowrap shrink-0">
           <span data-design-text-token="label-lg">GitHub</span>
           <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
         </a>
@@ -148,10 +148,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <section aria-labelledby="hero-title" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
       <div class="lg:col-span-7 bg-surface border border-outline-variant rounded-xl p-gutter-lg md:p-gutter-xl shadow-sm flex flex-col justify-center gap-gutter-md">
         <span class="inline-flex items-center w-fit px-gutter-md py-gutter-xs rounded-full bg-pastel-peach text-on-pastel-peach font-label text-label-sm" data-design-text-token="label-sm">
-          @stevenliu-lab · 開源專案
+          @zelythur-lab · 開源專案
         </span>
         <h1 id="hero-title" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance break-words">
-          stevenliu-lab
+          zelythur-lab
         </h1>
         <p class="font-body text-body-lg text-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
           開源媒體工具與自學資安課程，簡單、好上手。
@@ -216,11 +216,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <div class="flex flex-col gap-gutter-sm">
             <div class="flex flex-wrap items-center gap-gutter-sm">
-              <a href="https://github.com/stevenliu-lab/yt-dlp-space" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-lg hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change whitespace-nowrap shrink-0">
+              <a href="https://github.com/zelythur-lab/yt-dlp-space" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-lg hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change whitespace-nowrap shrink-0">
                 <span data-design-text-token="label-lg">開啟專案</span>
                 <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
               </a>
-              <button type="button" data-copy-prompt="請幫我把 https://github.com/stevenliu-lab/yt-dlp-space 掛載成一個 fullstack 空間。repo 裡 muse-space/ 是已實測的 Muse 空間版原始碼，請照它原樣建立空間、不要自己重寫邏輯，只需把 yt-dlp、ffmpeg、node 的工具路徑改成你環境裡實際的位置，並確認環境裡有安裝 yt-dlp、ffmpeg 和 node（缺的自動安裝）。重要：下載必須用背景任務加前端輪詢進度，建立任務要立刻回傳 jobId，不要在單次請求裡同步等下載跑完，空間單次請求有 30 秒上限，同步等會被砍掉報錯或卡在建立任務。" class="copy-prompt-btn inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-lg hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change whitespace-nowrap shrink-0">
+              <button type="button" data-copy-prompt="請幫我把 https://github.com/zelythur-lab/yt-dlp-space 掛載成一個 fullstack 空間。repo 裡 muse-space/ 是已實測的 Muse 空間版原始碼，請照它原樣建立空間、不要自己重寫邏輯，只需把 yt-dlp、ffmpeg、node 的工具路徑改成你環境裡實際的位置，並確認環境裡有安裝 yt-dlp、ffmpeg 和 node（缺的自動安裝）。重要：下載必須用背景任務加前端輪詢進度，建立任務要立刻回傳 jobId，不要在單次請求裡同步等下載跑完，空間單次請求有 30 秒上限，同步等會被砍掉報錯或卡在建立任務。" class="copy-prompt-btn inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-lg hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change whitespace-nowrap shrink-0">
                 <span data-design-text-token="label-lg">複製提示詞</span>
               </button>
             </div>
@@ -248,11 +248,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <div class="flex flex-col gap-gutter-sm">
             <div class="flex flex-wrap items-center gap-gutter-sm">
-              <a href="https://github.com/stevenliu-lab/ffmpeg-space" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-lg hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change whitespace-nowrap shrink-0">
+              <a href="https://github.com/zelythur-lab/ffmpeg-space" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-lg hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change whitespace-nowrap shrink-0">
                 <span data-design-text-token="label-lg">開啟專案</span>
                 <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
               </a>
-              <button type="button" data-copy-prompt="請幫我把 https://github.com/stevenliu-lab/ffmpeg-space 掛載成一個 fullstack 空間。repo 裡 muse-space/ 是已實測的 Muse 空間版原始碼，請照它原樣建立空間、不要自己重寫邏輯，只需把 ffmpeg 的工具路徑改成你環境裡實際的位置，並確認環境裡有安裝 ffmpeg（缺的自動安裝）。重要：轉檔必須用背景任務加前端輪詢進度，建立任務要立刻回傳 jobId，不要在單次請求裡同步等轉檔跑完，空間單次請求有 30 秒上限，同步等會被砍掉報錯或卡在建立任務。" class="copy-prompt-btn inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-lg hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change whitespace-nowrap shrink-0">
+              <button type="button" data-copy-prompt="請幫我把 https://github.com/zelythur-lab/ffmpeg-space 掛載成一個 fullstack 空間。repo 裡 muse-space/ 是已實測的 Muse 空間版原始碼，請照它原樣建立空間、不要自己重寫邏輯，只需把 ffmpeg 的工具路徑改成你環境裡實際的位置，並確認環境裡有安裝 ffmpeg（缺的自動安裝）。重要：轉檔必須用背景任務加前端輪詢進度，建立任務要立刻回傳 jobId，不要在單次請求裡同步等轉檔跑完，空間單次請求有 30 秒上限，同步等會被砍掉報錯或卡在建立任務。" class="copy-prompt-btn inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-lg hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change whitespace-nowrap shrink-0">
                 <span data-design-text-token="label-lg">複製提示詞</span>
               </button>
             </div>
@@ -280,11 +280,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <div class="flex flex-col gap-gutter-sm">
             <div class="flex flex-wrap items-center gap-gutter-sm">
-              <a href="https://github.com/stevenliu-lab/pdf-space" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-lg hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change whitespace-nowrap shrink-0">
+              <a href="https://github.com/zelythur-lab/pdf-space" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-lg hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change whitespace-nowrap shrink-0">
                 <span data-design-text-token="label-lg">開啟專案</span>
                 <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
               </a>
-              <button type="button" data-copy-prompt="請幫我把 https://github.com/stevenliu-lab/pdf-space 掛載成一個 fullstack 空間。repo 裡 muse-space/ 是已實測的 Muse 空間版原始碼，請照它原樣建立空間、不要自己重寫邏輯，只需把工具路徑改成你環境裡實際的位置，並確認環境裡有安裝 libreoffice 與 fonts-noto-cjk 中文字型（缺的自動安裝）。重要：處理必須用背景任務加前端輪詢進度，建立任務要立刻回傳 jobId，不要在單次請求裡同步等處理跑完，空間單次請求有 30 秒上限，同步等會被砍掉報錯或卡在建立任務。" class="copy-prompt-btn inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-lg hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change whitespace-nowrap shrink-0">
+              <button type="button" data-copy-prompt="請幫我把 https://github.com/zelythur-lab/pdf-space 掛載成一個 fullstack 空間。repo 裡 muse-space/ 是已實測的 Muse 空間版原始碼，請照它原樣建立空間、不要自己重寫邏輯，只需把工具路徑改成你環境裡實際的位置，並確認環境裡有安裝 libreoffice 與 fonts-noto-cjk 中文字型（缺的自動安裝）。重要：處理必須用背景任務加前端輪詢進度，建立任務要立刻回傳 jobId，不要在單次請求裡同步等處理跑完，空間單次請求有 30 秒上限，同步等會被砍掉報錯或卡在建立任務。" class="copy-prompt-btn inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-lg hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change whitespace-nowrap shrink-0">
                 <span data-design-text-token="label-lg">複製提示詞</span>
               </button>
             </div>
@@ -347,7 +347,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <footer class="bg-surface border-t border-outline-variant mt-section">
     <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
       <p class="font-body text-body-md text-on-surface-variant text-center sm:text-left" data-design-text-token="body-md">
-        stevenliu-lab · 開源專案
+        zelythur-lab · 開源專案
       </p>
       <nav aria-label="頁尾導覽" class="flex flex-wrap items-center justify-center gap-gutter-md">
         <a href="#products" class="inline-flex items-center min-h-[44px] px-gutter-xs font-label text-label-sm text-on-surface-variant hover:text-primary underline underline-offset-4">
